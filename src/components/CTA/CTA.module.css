@@ -1,0 +1,86 @@
+.cta {
+    background: linear-gradient(135deg, #3b3054 0%, #2d1b69 100%);
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 2rem 0;
+    line-height: 1.2;
+}
+
+.button {
+    background-color: #2acfcf;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Tablet styles */
+@media (max-width: 768px) {
+    .cta {
+        padding: 3rem 0;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .button {
+        padding: 0.9rem 1.8rem;
+        font-size: 1rem;
+    }
+}
+
+/* Mobile styles */
+@media (max-width: 480px) {
+    .cta {
+        padding: 2.5rem 0;
+    }
+
+    .container {
+        padding: 0 1rem;
+    }
+
+    .title {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .button {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .container {
+        padding: 0 0.5rem;
+    }
+
+    .title {
+        font-size: 1.6rem;
+    }
+
+    .button {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.8rem;
+    }
+}

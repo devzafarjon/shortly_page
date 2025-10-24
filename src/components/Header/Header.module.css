@@ -1,0 +1,106 @@
+.header {
+    background-color: #ffffff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #232127;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.navList {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+
+.navList a {
+    color: #9e9aa7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.authButtons {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.loginBtn {
+    background: none;
+    border: none;
+    color: #9e9aa7;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+}
+
+.signupBtn {
+    background-color: #2acfcf;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .authButtons {
+        gap: 0.5rem;
+    }
+
+    .signupBtn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .container {
+        padding: 0 0.5rem;
+    }
+
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+
+    .authButtons {
+        gap: 0.3rem;
+    }
+
+    .loginBtn {
+        padding: 0.3rem 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .signupBtn {
+        padding: 0.3rem 0.8rem;
+        font-size: 0.8rem;
+    }
+}
